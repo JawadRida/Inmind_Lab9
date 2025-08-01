@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "YUUyEq7xK7A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jawad\\RiderProjects\\Inmind_Lab9\\ChatHub\\ChatHub.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\10.0.0-preview.6.25358.103\\microsoft.aspnetcore.connections.abstractions.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\10.0.0-preview.6.25358.103\\microsoft.aspnetcore.signalr.common.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\10.0.0-preview.6.25358.103\\microsoft.bcl.asyncinterfaces.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0-preview.6.25358.103\\microsoft.extensions.dependencyinjection.abstractions.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.extensions.features\\10.0.0-preview.6.25358.103\\microsoft.extensions.features.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.extensions.options\\10.0.0-preview.6.25358.103\\microsoft.extensions.options.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0-preview.6.25358.103\\microsoft.extensions.primitives.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\system.io.pipelines\\10.0.0-preview.6.25358.103\\system.io.pipelines.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\system.text.encodings.web\\10.0.0-preview.6.25358.103\\system.text.encodings.web.10.0.0-preview.6.25358.103.nupkg.sha512",
+    "C:\\Users\\Jawad\\.nuget\\packages\\system.text.json\\10.0.0-preview.6.25358.103\\system.text.json.10.0.0-preview.6.25358.103.nupkg.sha512"
+  ],
+  "logs": []
+}

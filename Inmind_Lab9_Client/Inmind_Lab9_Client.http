@@ -1,0 +1,6 @@
+@Inmind_Lab9_Client_HostAddress = http://localhost:5126
+
+GET {{Inmind_Lab9_Client_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
